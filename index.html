@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Happy Birthday</title>
+<style>
+body{
+background:black;
+color:white;
+text-align:center;
+font-family:Arial;
+overflow:hidden;
+}
+
+h1{
+color:pink;
+margin-top:100px;
+font-size:50px;
+}
+
+img{
+width:220px;
+border-radius:20px;
+box-shadow:0 0 20px pink;
+}
+
+.heart{
+position:absolute;
+font-size:25px;
+animation:fall 5s linear infinite;
+}
+
+@keyframes fall{
+0%{transform:translateY(-100px);}
+100%{transform:translateY(100vh);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Birthday ❤️</h1>
+
+<img src="foto.jpg">
+
+<p>Untuk kamu yang spesial</p>
+
+<script>
+function love(){
+let heart=document.createElement("div")
+heart.className="heart"
+heart.innerHTML="❤️"
+heart.style.left=Math.random()*100+"vw"
+document.body.appendChild(heart)
+
+setTimeout(()=>{
+heart.remove()
+},5000)
+}
+
+setInterval(love,300)
+</script>
+
+</body>
+</html>
